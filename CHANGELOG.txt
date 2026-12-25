@@ -1,0 +1,36 @@
+PR.SOCIAL — by Budi Hertanto
+Catatan perubahan per versi (urut dari yang terbaru)
+
+v2.2.4 (core v16.1.4)
+- Task dicoba dari yang paling baru dulu, bukan reward
+  tertinggi yang paling rebutan dan selalu tempat penuh.
+- 8 skip beruntun: langsung ambil daftar task segar.
+- Jeda antar skip dipangkas 1,5 detik jadi 0,4 detik.
+
+v2.2.3 (core v16.1.3)
+- Alasan task gagal dimulai sekarang tampil jelas di log
+  (tempat penuh / limit / akun dibatasi / sesi tidak valid).
+- Task tempat penuh dihitung SKIP, bukan GAGAL.
+- Kena limit pr.social: menunggu 60 detik lalu mencoba lagi,
+  task tidak dihanguskan.
+- Akun dibatasi / sesi tidak valid: script berhenti dengan alasan.
+- Jeda 1,5 detik antar percobaan start yang gagal.
+- Paket pembeli sekarang bernama urut per versi:
+  pr_social_so_aarch64_py314_v<versi>.zip
+
+v2.2.2 (core v16.1.2)
+- Panel pengaturan sesi sebelum login: target harian,
+  jeda antar tugas (detik), istirahat tiap berapa task,
+  lama istirahat (menit). Enter = nilai bawaan.
+- Pengaturan aktif tampil di dashboard.
+- Opsi perintah: --daily-target, --task-delay, --rest-every,
+  --rest-minutes, --no-settings.
+
+v2.2.1 (core v16.1.1)
+- Kredit "by Budi Hertanto" di banner, dashboard, ringkasan,
+  dan --help.
+- Proxy tunggal via --proxy / PR_SOCIAL_PROXY, kredensial
+  tidak pernah ditampilkan.
+- Dashboard ringkas responsif untuk Termux potrait.
+- Login cookie dua langkah dengan input termasking.
+- Keluar: q / Esc / Ctrl+C di dashboard, exit di prompt cookie.
